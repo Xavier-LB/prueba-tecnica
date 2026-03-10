@@ -11,7 +11,6 @@ Construye una planilla de conciliacion que la contadora pueda reutilizar cada me
 - Importa ambos CSVs a Google Sheets
 - Crea una hoja de conciliacion que cruce cada factura con su pago en el banco usando BUSCARV (pista: la descripcion del banco incluye el numero de factura, ej: `PAGO PROV CCU FACT 101`)
 - Agrega formulas para detectar automaticamente: diferencias de monto, facturas sin pago, pagos duplicados (CONTAR.SI)
-- Usa formato condicional para marcar visualmente las anomalias
 
 La planilla debe funcionar sola — si el proximo mes se cambian los datos, las formulas deben seguir detectando problemas.
 
