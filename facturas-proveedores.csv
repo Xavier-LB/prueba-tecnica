@@ -1,0 +1,63 @@
+n_factura,fecha,proveedor,monto_neto,iva,monto_total,estado
+101,2026-01-02,CCU,1248403,237197,1485600,emitida
+102,2026-01-08,CCU,1460504,277496,1738000,emitida
+103,2026-01-15,CCU,1000000,190000,1190000,emitida
+104,2026-01-22,CCU,1100000,209000,1309000,emitida
+105,2026-01-28,CCU,890756,169244,1060000,emitida
+201,2026-01-03,Distribuidora Martinez,750000,142500,892500,emitida
+202,2026-01-09,Distribuidora Martinez,900000,171000,1071000,emitida
+203,2026-01-15,Distribuidora Martinez,785714,149286,935000,emitida
+204,2026-01-22,Distribuidora Martinez,684874,130126,815000,emitida
+205,2026-01-29,Distribuidora Martinez,563025,106975,670000,emitida
+301,2026-01-03,Carnes Don Pedro,550252,104548,654800,emitida
+302,2026-01-09,Carnes Don Pedro,663445,126055,789500,emitida
+303,2026-01-16,Carnes Don Pedro,455462,86538,542000,emitida
+304,2026-01-22,Carnes Don Pedro,401849,76351,478200,emitida
+305,2026-01-28,Carnes Don Pedro,520168,98832,619000,emitida
+401,2026-01-04,Viña Santa Rita,950420,180580,1131000,emitida
+402,2026-01-13,Viña Santa Rita,719328,136672,856000,emitida
+403,2026-01-21,Viña Santa Rita,605042,114958,720000,emitida
+404,2026-01-29,Viña Santa Rita,478151,90849,569000,emitida
+501,2026-01-02,Frutas y Verduras El Huerto,440000,83600,523600,emitida
+502,2026-01-08,Frutas y Verduras El Huerto,346891,65909,412800,emitida
+503,2026-01-15,Frutas y Verduras El Huerto,318403,60497,378900,emitida
+504,2026-01-22,Frutas y Verduras El Huerto,374118,71082,445200,emitida
+505,2026-01-29,Frutas y Verduras El Huerto,289916,55084,345000,emitida
+601,2026-01-04,Panificadora Central,299328,56872,356200,emitida
+602,2026-01-11,Panificadora Central,251008,47692,298700,emitida
+603,2026-01-18,Panificadora Central,346639,65861,412500,emitida
+604,2026-01-25,Panificadora Central,277311,52689,330000,emitida
+701,2026-01-04,Coca-Cola Andina,620168,117832,738000,emitida
+702,2026-01-12,Coca-Cola Andina,514286,97714,612000,emitida
+703,2026-01-20,Coca-Cola Andina,445378,84622,530000,emitida
+704,2026-01-27,Coca-Cola Andina,357143,67857,425000,emitida
+801,2026-01-05,Aceites del Sur,378151,71849,450000,emitida
+802,2026-01-12,Aceites del Sur,300000,57000,357000,emitida
+803,2026-01-19,Aceites del Sur,300000,57000,357000,emitida
+804,2026-01-26,Aceites del Sur,252101,47899,300000,emitida
+901,2026-01-05,Lacteos del Campo,224622,42678,267300,emitida
+902,2026-01-13,Lacteos del Campo,260924,49576,310500,emitida
+903,2026-01-20,Lacteos del Campo,243193,46207,289400,emitida
+904,2026-01-27,Lacteos del Campo,201681,38319,240000,emitida
+1001,2026-01-06,Limpieza Industrial SpA,320000,60800,380800,emitida
+1002,2026-01-16,Limpieza Industrial SpA,240000,45600,285600,emitida
+1003,2026-01-26,Limpieza Industrial SpA,195798,37202,233000,emitida
+1101,2026-01-20,Uniforms Ltda,150000,28500,178500,emitida
+1201,2026-01-06,Pescaderia del Puerto,520000,98800,618800,emitida
+1202,2026-01-16,Pescaderia del Puerto,445378,84622,530000,emitida
+1203,2026-01-26,Pescaderia del Puerto,380672,72328,453000,emitida
+1301,2026-01-07,Congelados del Pacifico,410084,77916,488000,emitida
+1302,2026-01-17,Congelados del Pacifico,352941,67059,420000,emitida
+1303,2026-01-27,Congelados del Pacifico,327731,62269,390000,emitida
+1401,2026-01-08,Especias y Condimentos La India,168067,31933,200000,emitida
+1402,2026-01-22,Especias y Condimentos La India,147059,27941,175000,emitida
+1501,2026-01-06,Desechables ProPack,231092,43908,275000,emitida
+1502,2026-01-16,Desechables ProPack,189076,35924,225000,emitida
+1503,2026-01-27,Desechables ProPack,210084,39916,250000,emitida
+1601,2026-01-07,Cafe Haiti,184874,35126,220000,emitida
+1602,2026-01-21,Cafe Haiti,159664,30336,190000,emitida
+1701,2026-01-05,Pasteleria Dulce Amor,176471,33529,210000,emitida
+1702,2026-01-15,Pasteleria Dulce Amor,155462,29538,185000,emitida
+1703,2026-01-25,Pasteleria Dulce Amor,197479,37521,235000,emitida
+1801,2026-01-07,Agua Mineral Vital,126050,23950,150000,emitida
+1802,2026-01-21,Agua Mineral Vital,134454,25546,160000,emitida
