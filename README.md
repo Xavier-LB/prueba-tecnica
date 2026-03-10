@@ -4,7 +4,7 @@ Puedes usar ChatGPT, Claude, Google, cualquier herramienta que quieras.
 
 En este repositorio hay dos archivos CSV: movimientos bancarios y facturas de proveedores de enero 2026 de un restaurante.
 
-## Entrega 1: Template de conciliacion en Google Sheets (20 min)
+## Entrega 1: Template de conciliacion en Google Sheets
 
 Construye una planilla de conciliacion que la contadora pueda reutilizar cada mes con datos nuevos. Debe tener **formulas reales** (no valores pegados):
 
@@ -14,7 +14,7 @@ Construye una planilla de conciliacion que la contadora pueda reutilizar cada me
 
 La planilla debe funcionar sola — si el proximo mes se cambian los datos, las formulas deben seguir detectando problemas.
 
-## Entrega 2: Prompt para la contadora (10 min)
+## Entrega 2: Prompt para la contadora
 
 La contadora no sabe usar IA. Escribe:
 
